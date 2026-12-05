@@ -69,7 +69,7 @@ Additionally, to simplify the process, choose no updates and applications to be 
 
 Assets and Compliance > Devices > Import Computer Information
 
-At this point, the Hyper-V VMId was used:
+At this point, the Hyper-V VMId was used as the SMBIOS GUID, and a dummy MAC address (11:11:11:11:11:11) was entered.:
 
 Powershell on the Hyper-V host: Get-VM TestVM | Select-Object VMId
 
