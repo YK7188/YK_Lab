@@ -89,6 +89,7 @@ The image below shows the VPN client types supported by Intune.
 Result: 
 
 - strongSwan was not available as a connection type in the Intune VPN profile template for Android Enterprise.
+- Unlike the Windows VPN profile template, the Android Enterprise VPN profile template does not provide a generic IKEv2/IPsec connection type either.
 - The strongSwan VPN client was therefore manually configured to use the PKCS certificate deployed through Intune.
 - The Android device successfully established a VPN connection using certificate-based authentication.
 
