@@ -39,7 +39,7 @@ Obtain Certificate signing request (CSR) from the VPN server and submit a PKCS c
 
 ```
 certreq -submit `
--config "SRV1.yasutakakojima8911.com\CORP-ROOT-CA" `
+-config "SRV1.xxxyyyzzz.com\CORP-ROOT-CA" `
 -attrib "CertificateTemplate:vpn Server" `
 C:\vpn-server\vpn-server.csr `
 C:\vpn-server\vpn-server.cer
