@@ -79,6 +79,16 @@ The command executed successfully and returned the hostname of the remote device
 
 <img src="https://github.com/YK7188/YK_Lab/blob/main/docs/images/28-RemoteAdministration_WinRM%20%26%20PSExec/12.WinRM_EntraDev_Succeed.jpg" width="600">
 
+```
+Additional verification — December 2026
+
+The default WinRM SPN prefix (HTTP) caused an authentication compatibility issue when using Entra ID credentials, while local account authentication worked without modification.
+
+Entra ID authentication succeeded after changing the SPN prefix to HOST on the source device, with the destination IP address already configured in TrustedHosts.
+
+reg add HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\WSMAN\Client /v spn_prefix
+```
+
 ---
 
 # Scenario 2 —PsExec on Intune Devices
